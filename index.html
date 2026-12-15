@@ -95,7 +95,7 @@
   }
 
   /* ---------- WORKS ---------- */
-  .works-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:24px; }
+  .works-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 400px), 1fr)); gap:24px; }
   .work-card{ background:var(--surface); border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; transition:border-color .2s, transform .2s; }
   .work-card:hover{ border-color:var(--cyan); transform:translateY(-4px); }
   .work-thumb{ aspect-ratio:16/10; background:var(--surface-2); border-bottom:1px solid var(--line); display:flex; align-items:center; justify-content:center; color:var(--text-dim); font-family:'JetBrains Mono', monospace; font-size:0.78rem; overflow:hidden; }
@@ -230,18 +230,17 @@
     </div>
     <div class="works-grid reveal">
       <div class="work-card">
-        <div class="work-thumb"><img src="graphics_thumb.webp" alt="Samples of my graphic designs"></div>
+        <div class="work-thumb"><img src="code_thumb.jpeg" alt="Samples of systems we created"></div>
         <div class="work-body">
           <div class="work-kind">Systems</div>
           <div class="work-title">Systems Created</div>
           <div class="work-desc">Created with multiple programming languages.</div>
           <div class="work-tags"><span class="tag">Program</span><span class="tag">Code</span></div>
-          <a class="work-link" href="https://drive.google.com/drive/folders/1xAy1lb97tAtk2siijOvOmE73_tQ-x_4f">View project →</a>
+          <a class="work-link" href="https://drive.google.com/drive/folders/1xAy1lb97tAtk2siijOvOmE73_tQ-x_4f" target="_blank" rel="noopener">View project →</a>
+        </div>
       </div>
-    </div>
-    <div class="works-grid reveal">
       <div class="work-card">
-        <div class="work-thumb"><img src="code_thumb.jpeg" alt="Samples of systems I/we Created"></div>
+        <div class="work-thumb"><img src="graphics_thumb.webp" alt="Samples of my graphic designs"></div>
         <div class="work-body">
           <div class="work-kind">Graphic Design</div>
           <div class="work-title">Collection of Graphics Designed</div>
